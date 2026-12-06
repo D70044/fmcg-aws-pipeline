@@ -1,0 +1,7 @@
+store,sku,on_hand
+R1,C1,0
+R1,G1,40
+R2,C1,15
+R4,G2,0
+R6,C3,55
+R6,C2,0
